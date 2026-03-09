@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Kerupuk Enak - Penjualan Kerupuk Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-cookie-bite"></i>
+                <span>Kerupuk Enak</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#produk">Produk</a></li>
+                    <li><a href="#tentang">Tentang</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon" onclick="toggleCart()">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Kerupuk Lezat<br>Nikmati Setiap Gigitan</h1>
+            <p>Kualitas terbaik dengan rasa authentic Indonesia</p>
+            <a href="#produk" class="btn-primary">Lihat Produk</a>
+        </div>
+    </section>
+
+    <!-- Produk Section -->
+    <section id="produk" class="products">
+        <div class="container">
+            <h2 class="section-title">Produk Kami</h2>
+            <div class="product-grid">
+                <!-- Produk 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1599599810694-b5ac4dd64b10?w=300&h=200&fit=crop" alt="Kerupuk Putih">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kerupuk Putih</h3>
+                        <p class="description">Kerupuk tradisional putih yang renyah dan lezat</p>
+                        <div class="price">Rp 15.000 / bks</div>
+                        <button class="btn-add" onclick="addToCart('Kerupuk Putih', 15000)">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Produk 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1585518519849-7cc0c92b2e50?w=300&h=200&fit=crop" alt="Kerupuk Bawang">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kerupuk Bawang</h3>
+                        <p class="description">Kerupuk dengan rasa bawang yang gurih</p>
+                        <div class="price">Rp 18.000 / bks</div>
+                        <button class="btn-add" onclick="addToCart('Kerupuk Bawang', 18000)">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Produk 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1599599810694-b5ac4dd64b10?w=300&h=200&fit=crop" alt="Kerupuk Kuning">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kerupuk Kuning</h3>
+                        <p class="description">Kerupuk kuning renyah cocok untuk gorengan</p>
+                        <div class="price">Rp 12.000 / bks</div>
+                        <button class="btn-add" onclick="addToCart('Kerupuk Kuning', 12000)">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Produk 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1585518519849-7cc0c92b2e50?w=300&h=200&fit=crop" alt="Kerupuk Pedas">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kerupuk Pedas</h3>
+                        <p class="description">Kerupuk dengan tingkat kepedasan tinggi</p>
+                        <div class="price">Rp 20.000 / bks</div>
+                        <button class="btn-add" onclick="addToCart('Kerupuk Pedas', 20000)">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Produk 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1585518519849-7cc0c92b2e50?w=300&h=200&fit=crop" alt="Kerupuk Udang">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kerupuk Udang</h3>
+                        <p class="description">Kerupuk dengan aroma udang yang khas</p>
+                        <div class="price">Rp 25.000 / bks</div>
+                        <button class="btn-add" onclick="addToCart('Kerupuk Udang', 25000)">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Produk 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1599599810694-b5ac4dd64b10?w=300&h=200&fit=crop" alt="Kerupuk Melinjo">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kerupuk Melinjo</h3>
+                        <p class="description">Kerupuk sehat dari bahan melinjo alami</p>
+                        <div class="price">Rp 22.000 / bks</div>
+                        <button class="btn-add" onclick="addToCart('Kerupuk Melinjo', 22000)">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Section -->
+    <section id="tentang" class="about">
+        <div class="container">
+            <h2 class="section-title">Tentang Kami</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Toko Kerupuk Enak</h3>
+                    <p>Kami adalah penyedia kerupuk berkualitas tinggi sejak 2010. Kami berkomitmen untuk memberikan produk kerupuk terbaik dengan bahan-bahan alami dan proses pembuatan yang higienis.</p>
+                    <p>Setiap kerupuk yang kami produksi melalui kualitas kontrol yang ketat untuk memastikan kepuasan pelanggan.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-leaf"></i>
+                            <span>Bahan Alami</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <span>Berkualitas</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-truck"></i>
+                            <span>Pengiriman Cepat</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak Section -->
+    <section id="kontak" class="contact">
+        <div class="container">
+            <h2 class="section-title">Hubungi Kami</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Jl. Raya Kerupuk No. 123, Jakarta</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <span>0812-3456-7890</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@kerupukEnak.com</span>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="submitForm(event)">
+                    <input type="text" id="nama" placeholder="Nama Anda" required>
+                    <input type="email" id="email" placeholder="Email Anda" required>
+                    <textarea id="pesan" placeholder="Pesan Anda" rows="5" required></textarea>
+                    <button type="submit" class="btn-primary">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-content">
+            <span class="close-cart" onclick="toggleCart()">&times;</span>
+            <h2>Keranjang Belanja</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <h3>Total: Rp <span id="cart-total">0</span></h3>
+            </div>
+            <button class="btn-checkout" onclick="checkout()">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Toko Kerupuk Enak. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
